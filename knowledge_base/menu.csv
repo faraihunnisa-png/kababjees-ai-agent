@@ -1,0 +1,243 @@
+item,category,price
+Cheese Naan,Starters,990
+Spicy Mexican Wings,Starters,1190
+Honey Mustard Wings,Starters,1190
+Dynamite Wings,Starters,1190
+BBQ Wings,Starters,1190
+Korean Wings,Starters,1190
+Supreme Nachos,Starters,1990
+Finger Fish,Starters,1500
+Fish & Chips,Starters,1500
+Dhaka Fish,Starters,1390
+Dhaka Chicken,Starters,1290
+Dynamite Chicken,Starters,1190
+Dynamite Prawn,Starters,1450
+Special Prawn Tempura,Starters,1590
+Peri Bites,Starters,1090
+Hummus,Starters,900
+French Fries,Starters,550
+Cheesy Fries,Starters,650
+Masala Fries,Starters,550
+Mayo Garlic Fries,Starters,550
+Stuffed Chicken Strips,Starters,1090
+Fresh Green Salad,Salads,375
+Russian Salad,Salads,1290
+Raita,Salads,375
+Hot & Sour Soup Red,Soups,450
+Hot & Sour Soup White,Soups,450
+Chicken Corn Soup,Soups,450
+Cream of Chicken Soup,Soups,550
+Sea Food Chowder,Soups,690
+Zinger Burger,Burgers and Sandwiches,1290
+Beef Burger,Burgers and Sandwiches,1290
+Chicken Burger,Burgers and Sandwiches,1290
+Chicken BBQ Burger,Burgers and Sandwiches,1290
+Club Sandwich,Burgers and Sandwiches,1490
+Grilled Chicken Sandwich,Burgers and Sandwiches,1490
+Moroccan Beef Steak,Beef Steaks,2850
+Mushroom Beef Steak,Beef Steaks,2850
+Tarragon Beef Steak,Beef Steaks,2850
+Pepper Beef Steak,Beef Steaks,2850
+Hawaiian Beef Steak,Beef Steaks,2850
+American Beef Steak,Beef Steaks,2850
+Kababjees Fire Beef Steak,Beef Steaks,2850
+Moroccan Chicken Steak,Chicken Steaks,1990
+Mushroom Chicken Steak,Chicken Steaks,1990
+Tarragon Chicken Steak,Chicken Steaks,1990
+Pepper Chicken Steak,Chicken Steaks,1990
+Hawaiian Chicken Steak,Chicken Steaks,1990
+American Chicken Steak,Chicken Steaks,1990
+Kababjees Fire Chicken Steak,Chicken Steaks,1990
+Chicken Chilli Dry,Chinese with Fried Rice,1920
+Chicken Chilli Gravy,Chinese with Fried Rice,1920
+Chicken Manchurian,Chinese with Fried Rice,1920
+Kungpao Chicken,Chinese with Fried Rice,1920
+Cashewnut Chicken,Chinese with Fried Rice,1920
+Schezwan Chicken,Chinese with Fried Rice,1920
+Honey Chicken,Chinese with Fried Rice,1920
+Manglaion Chicken,Chinese with Fried Rice,1920
+Korean Spicy Chicken,Chinese with Fried Rice,1920
+Spicy Garlic Chicken,Chinese with Fried Rice,1920
+Chicken with Oyster Sauce,Chinese with Fried Rice,1920
+Sizzling Chicken,Chinese with Fried Rice,1920
+Korean Red Sauce Chicken,Chinese with Fried Rice,1920
+Chicken Shashlik,Chinese with Fried Rice,1920
+Blackpepper Chicken,Chinese with Fried Rice,1920
+Basil Chicken,Chinese with Fried Rice,1920
+Thai Red Curry,Chinese with Fried Rice,1920
+Thai Green Curry,Chinese with Fried Rice,1920
+Beef Chilli Dry,Chinese with Fried Rice,2190
+Kungpao Beef,Chinese with Fried Rice,2190
+Sizzling Beef,Chinese with Fried Rice,2190
+Bejing Beef,Chinese with Fried Rice,2190
+Manglaion Beef,Chinese with Fried Rice,2190
+Beef with Oyster Sauce,Chinese with Fried Rice,2190
+Basil Prawn,Chinese with Fried Rice,2190
+Kungpao Prawn,Chinese with Fried Rice,2190
+Prawn Chilli Dry,Chinese with Fried Rice,2190
+Thai Spicy Prawn,Chinese with Fried Rice,2190
+Fish Chilli Dry,Chinese with Fried Rice,2190
+Chicken Mandi (Regular),Arabic,1990
+Chicken Mandi (Full),Arabic,3690
+Mutton Mandi (Regular),Arabic,3400
+Mutton Mandi (Full),Arabic,5990
+Chicken Madbee (Regular),Arabic,1990
+Chicken Madbee (Full),Arabic,3690
+Mutton Madbee (Regular),Arabic,3400
+Mutton Madbee (Full),Arabic,5990
+Chicken Fried Rice,Rice and Noodles,990
+Egg Fried Rice,Rice and Noodles,850
+Vegetable Fried Rice,Rice and Noodles,850
+Masala Fried Rice,Rice and Noodles,1190
+Chicken Chowmein,Rice and Noodles,1490
+Vegetable Chowmein,Rice and Noodles,1390
+Special Chowmein,Rice and Noodles,1590
+Spicy Szechuan Chowmein,Rice and Noodles,1590
+Chicken Alfredo,Pasta,1690
+Pesto Chicken Pasta,Pasta,1690
+Parmesan Chicken Pasta,Pasta,1690
+Spicy Shrimp Fettuccine,Pasta,1690
+Spicy Chicken Alfredo,Pasta,1690
+Afghani Boti (6 Seekh),Afghani,1590
+Afghani Boti (12 Seekh),Afghani,3090
+Chicken Behari Boti,Barbecue,1550
+Karachi Malai Boti,Barbecue,1550
+Lahori Malai Boti,Barbecue,1550
+Chicken Tikka,Barbecue,790
+Chicken Malai Tikka,Barbecue,850
+Chicken Bihari Tikka,Barbecue,750
+Tandoori Chicken Boti,Barbecue,1490
+Chicken Afghani Boti,Barbecue,1390
+Chicken Chargha BBQ,Barbecue,2750
+Beef Behari Boti,Barbecue,1600
+Mutton Chops Namkeen,Barbecue,2750
+Mutton Chops Masala,Barbecue,2750
+Mutton Ribs (Half),Barbecue,2950
+Mutton Ribs (Full),Barbecue,5290
+Fish Tikka,Barbecue,1590
+Grilled BBQ Fish,Barbecue,3690
+Red Snapper BBQ,Barbecue,4890
+Red Snapper Fried,Barbecue,4890
+Lebanese Boneless Boti,Barbecue,1490
+Turk Tikkah Boti,Barbecue,1490
+Mutton Rango Kabab,Kabab,1690
+Mutton Cheese Kabab,Kabab,1790
+Mutton Sizzling Kabab,Kabab,1990
+1 Meter Rango Kabab,Kabab,3700
+1 Meter Reshmi Kabab,Kabab,3500
+Chicken Turkish Kabab,Kabab,1500
+Beef Seekh Kabab,Kabab,1500
+Beef Gola Kabab,Kabab,1500
+Beef Chullu Kabab,Kabab,1690
+Chicken Spicy Kabab,Kabab,1500
+Chicken Reshmi Kabab,Kabab,1500
+Chicken Malai Kabab,Kabab,1500
+Chicken Cheese Kabab,Kabab,1500
+Family Platter,Platters,19990
+BBQ Kabab Platter,Platters,4900
+Turk Boti Kabab Platter,Platters,3900
+BBQ Mix Platter,Platters,10590
+Chicken Peshawari Karahi (Half),Karahi and Tawa,2350
+Chicken Peshawari Karahi (Full),Karahi and Tawa,3350
+Chicken White Karahi (Half),Karahi and Tawa,2350
+Chicken White Karahi (Full),Karahi and Tawa,3350
+Chicken Shinwari Karahi (Half),Karahi and Tawa,2350
+Chicken Shinwari Karahi (Full),Karahi and Tawa,3350
+Mutton Peshawari Karahi (Half),Karahi and Tawa,3200
+Mutton Peshawari Karahi (Full),Karahi and Tawa,5200
+Mutton White Karahi (Half),Karahi and Tawa,3200
+Mutton White Karahi (Full),Karahi and Tawa,5200
+Mutton Shinwari Karahi (Half),Karahi and Tawa,3200
+Mutton Shinwari Karahi (Full),Karahi and Tawa,5200
+Brain Tawa Masala,Karahi and Tawa,2150
+Mutton Tawa Qeema,Karahi and Tawa,1890
+Mix Kata Kat,Karahi and Tawa,2240
+Chicken Tawa Qeema,Karahi and Tawa,1490
+Paneer Reshmi Handi,Handi,2890
+Prawn Handi,Handi,2890
+Palak Paneer,Handi,1890
+Chicken Makhni Handi,Handi,2590
+Daal Makhni Handi,Handi,1690
+Mix Vegetable Handi,Handi,1690
+Plain Naan,Tandoor,95
+Roghni Naan,Tandoor,195
+Puri Paratha,Tandoor,195
+Garlic Naan,Tandoor,195
+Whole Wheat Naan,Tandoor,145
+Chapatti,Tandoor,90
+Kandhari Naan,Tandoor,395
+Kiwi Kiss Mojito,Mojitos,750
+Tipsy Tiki Mojito,Mojitos,750
+Pineapple Express Mojito,Mojitos,750
+Ocean Breeze Mojito,Mojitos,750
+Peachy Keen Mojito,Mojitos,750
+Strawberry Fields Mojito,Mojitos,750
+Blackberry Mojito,Mojitos,750
+Passion Madness Mojito,Mojitos,750
+Red Bull Moctail,Mojitos,900
+Red and White Slush,Slush,690
+Lemon Mint Slush,Slush,690
+Ginger Mint Slush,Slush,690
+Green Apple Slush,Slush,690
+Mint Margarita Slush,Slush,750
+Ocean Blue Slush,Slush,690
+Kiss on Beach Slush,Slush,750
+Kababjees Special Slush,Slush,900
+Lotus Cheese Shake,Shakes,950
+Chocolate Shake,Shakes,860
+Strawberry Cheese Shake,Shakes,860
+Kit Kat Shake,Shakes,900
+Pina Colada,Shakes,700
+Mix Berry Smoothie,Shakes,900
+Strawberry Smoothie,Shakes,750
+Banana Smoothie,Shakes,750
+Passion Iced Tea,Iced Tea,650
+Peach Iced Tea,Iced Tea,650
+Lemon Iced Tea,Iced Tea,650
+Strawberry Iced Tea,Iced Tea,650
+Cappuccino,Coffee,550
+Latte,Coffee,550
+Americano,Coffee,495
+Macchiato,Coffee,560
+Cafe Moccha,Coffee,590
+Spanish Latte,Coffee,560
+Black Coffee,Coffee,375
+Espresso,Coffee,450
+Iced Latte,Coffee,590
+Iced Moccha,Coffee,740
+Iced Vanilla Latte,Coffee,740
+Iced Caramel Latte,Coffee,740
+Iced Spanish Latte,Coffee,740
+Lotus Iced Latte,Coffee,740
+Coffee Moccha,Coffee,750
+Vanilla Frappe,Coffee,760
+Caramel Frappe,Coffee,750
+Lotus Frappe,Coffee,1040
+Moccha Frappe,Coffee,860
+Salted Caramel Frappe,Coffee,750
+Soft Drink,Drinks,190
+Soft Drink Diet,Drinks,190
+Fresh Lime,Drinks,280
+Mineral Water Small,Drinks,100
+Mineral Water Large,Drinks,170
+Lemon Grass Tea,Drinks,370
+Elaichi Tea,Drinks,370
+Doodh Patti Tea,Drinks,370
+Kashmiri Tea,Drinks,550
+Lassi,Drinks,450
+Chocolate Cake Slice,Desserts,525
+Nutella Brownie,Desserts,450
+Ferrero Rocher Cake Slice,Desserts,525
+Ice Cream,Desserts,375
+Molten Lava with Ice Cream,Desserts,590
+Red Velvet Cake Slice,Desserts,525
+New York Cheese Cake Slice,Desserts,525
+Kulfi,Desserts,320
+Kunafa,Desserts,990
+Apple Juice,Juices,550
+Orange Juice,Juices,550
+Grape Fruit Juice,Juices,550
+Pomegranate Juice,Juices,550
+Sugarcane Juice,Juices,550
+Watermelon Juice,Juices,550
+Falsa Juice,Juices,550

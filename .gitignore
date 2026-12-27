@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+vector_store/
+database/
+.streamlit/secrets.toml
+*.ipynb
