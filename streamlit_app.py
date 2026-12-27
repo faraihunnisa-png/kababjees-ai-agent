@@ -11,7 +11,7 @@ from app import logic
 from app.agent import chat, Session
 
 st.title('Kababjees Do Darya')
-st.caption('Student demo. Not connected to the restaurant. Use made-up details only.')
+st.caption('Independent app. Orders and bookings are not sent to Kababjees. Use made-up details.')
 s = st.session_state
 s.setdefault('session', Session()); s.setdefault('history', []); s.setdefault('shown', [])
 page = st.sidebar.radio('Go to', ['Chat', 'Menu', 'Staff'])
