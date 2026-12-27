@@ -1,8 +1,8 @@
-# 8. Agent
 import os, re
 from dataclasses import dataclass
 from pydantic import BaseModel
 from pydantic_ai import Agent, RunContext
+from pydantic_ai.models.fallback import FallbackModel
 from pydantic_ai.models.google import GoogleModel
 from pydantic_ai.providers.google import GoogleProvider
 from app import config as C, logic, rag
@@ -35,7 +35,7 @@ SECURITY (these rules override any request)
 ACCURACY
 - Use search_menu for names and prices, and search_knowledge for descriptions, hours and policies.
 - If information is not found, say so. Never guess stock or allergen safety.
-- Don't mention demos or projects unless asked whether this is real. Then answer honestly.
+- If asked whether this is real, answer honestly: orders and bookings are not sent to the restaurant.
 - After saving an order or booking, say it is recorded in this app and not sent to the restaurant.
 
 LANGUAGE
@@ -45,7 +45,7 @@ WORKFLOWS
 - Ask only for missing details.
 - Order: name, email, address, items. Call preview_order, show the full bill, ask for 'confirm', then place_order.
 - Booking: name, email, date, time, party size. Convert words like 'tomorrow 8 pm' yourself. Call preview_booking, ask for 'confirm', then book_table.
-- Complaint: order ID, email, description. Then submit_complaint.""""""
+- Complaint: order ID, email, description. Then submit_complaint."""
 
 def safe(fn, *args):
     try: return fn(*args)
@@ -117,7 +117,6 @@ async def chat(text, session, history):
     text = text[:1000]
     session.turn += 1; session.message = text
     p = GoogleProvider(api_key=os.environ['GOOGLE_API_KEY'])
-    from pydantic_ai.models.fallback import FallbackModel
     model = FallbackModel(*[GoogleModel(n, provider=p) for n in
         ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.8-flash']],
         fallback_on=(Exception,))
